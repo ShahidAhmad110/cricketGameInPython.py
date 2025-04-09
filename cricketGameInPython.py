@@ -1,6 +1,24 @@
 import random
+from logging.config import stopListening
 from turtledemo.penrose import start
 from typing import overload
+
+class players:
+    def __init__(self,name , role):
+        self.name = name
+        self.role = role
+
+        def get_name(self):
+            return self.name
+
+        def get_role(self):
+            return self.role
+
+        def set_name(self,name):
+            self.name = name
+
+        def set_role(self,role):
+            self.role = role
 
 class Inning:
     def __init__(self): #constructor: (a special class function that call itself on/upon object creation)
@@ -42,7 +60,7 @@ if 0 <= choise_game < len(game_Types):
     print(f"You choosed  {choise_Team} Game ")
 
 print("************ Choose  Teams ***************")
-teams = ["pak" , "afg" , "ind" ,"aus"]
+teams = ["pak" , "afg" , "ind" ,"aus" , "usa"]
 for index, team  in enumerate(teams , 0):
     print(f"{index+1} , {team.upper()}")
 
@@ -68,7 +86,7 @@ while True:
                 print(" good you select anther team ")
                 break
             else:
-                print(f"{team_A.upper()} is already selected  : Please select anther team: ")
+                print(f"{team_A.upper()} is already selected : ")
         else:
             print(f"Please enter 1 - {len(teams)}  Numbers")
     except ValueError:
@@ -115,6 +133,9 @@ while total_innings <= 2: #just we need two innings
         if random_Runs == 0:
             print("you Loss a wicket : ")
             total_wickets += 1
+            if total_wickets >= 10:
+                print(" All out! Inning ended.")
+                break
         elif random_Runs == 1:
             total_runs_list.append(1)
             print("Runs: 1 ")
@@ -132,13 +153,15 @@ while total_innings <= 2: #just we need two innings
             print("Runs: 4 ")
             total_runs += 4
         elif random_Runs == 5:
-            print("you loss a wicket :")
+            print("Yor loss a wicket : ")
             total_wickets += 1
+            if total_wickets >= 10:
+                print(" All out! Inning ended.")
+                break
         else:
             total_runs_list.append(6)
             print("Runs: 6")
             total_runs += 6
-
 
     current_inning = first_inning if total_innings == 1 else second_inning
     current_inning.set_runs_list(total_runs)
