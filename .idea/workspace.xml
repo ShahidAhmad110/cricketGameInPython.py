@@ -5,6 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="54ec99d7-64ba-4b4e-9182-0dd5787c05c3" name="Changes" comment="added players&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cricketGameInPython.py" beforeDir="false" afterPath="$PROJECT_DIR$/cricketGameInPython.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -302,7 +303,23 @@
       <option name="project" value="LOCAL" />
       <updated>1744816448913</updated>
     </task>
-    <option name="localTasksCounter" value="19" />
+    <task id="LOCAL-00019" summary="added players&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;">
+      <option name="closed" value="true" />
+      <created>1744817151383</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1744817151383</updated>
+    </task>
+    <task id="LOCAL-00020" summary="added players&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;">
+      <option name="closed" value="true" />
+      <created>1744818378059</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1744818378059</updated>
+    </task>
+    <option name="localTasksCounter" value="21" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -322,11 +339,11 @@
     <MESSAGE value="First code in cricket game wickets condition on every inning cricketGameInPython.py" />
     <MESSAGE value="First code in cricket game wickets condition on every inning &#10;Massid ball&#10;cricketGameInPython.py" />
     <MESSAGE value="added players names    crickteGameInPython.py" />
-    <MESSAGE value="added players names" />
     <MESSAGE value="added players names&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;" />
     <MESSAGE value="added players" />
     <MESSAGE value="added players in cricket games" />
     <MESSAGE value="added players&#10;&lt;shahidahmad8793@gmail.com&gt;" />
+    <MESSAGE value="added players names" />
     <MESSAGE value="added players&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;" />
     <option name="LAST_COMMIT_MESSAGE" value="added players&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;" />
   </component>

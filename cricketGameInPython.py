@@ -125,8 +125,7 @@ first_inning.set_players(team_squads[team_A])
 
 second_inning = Inning()
 second_inning.set_team_name(team_B)
-first_inning.set_players(team_squads[team_B])
-
+second_inning.set_players(team_squads[team_B])
 
 team_Name = first_inning if random_Number == 1 else second_inning
 if choise_game  == 0:
@@ -159,22 +158,28 @@ while total_innings <= 2: #just we need two innings
             total_runs += 1
         elif random_Runs == 2:
             total_runs_list.append(2)
-            print(f"{current_inning.get_players()[batsmen[current_batsman]]}Runs: 2 ")
+            print(f"{current_inning.get_players()[batsmen[current_batsman]]} Runs: 2 ")
             total_runs += 2
         elif random_Runs == 3:
             total_runs_list.append(3)
-            print(f"{current_inning.get_players()[batsmen[current_batsman]]}Runs: 3 ")
+            print(f"{current_inning.get_players()[batsmen[current_batsman]]} Runs: 3 ")
             total_runs += 3
         elif random_Runs == 4:
             total_runs_list.append(4)
-            print(f"{current_inning.get_players()[batsmen[current_batsman]]}Runs: 4 ")
+            print(f"{current_inning.get_players()[batsmen[current_batsman]]} Runs: 4 ")
             total_runs += 4
         elif random_Runs == 5:
-            print(f"{current_inning.get_players()[batsmen[current_batsman]]} is out: ")
+            print(f"{current_inning.get_players()[batsmen[current_batsman]]} is out!")
             total_wickets += 1
+            if total_wickets < 10:
+                new_batsman = max(batsmen) + 1
+                if new_batsman < len(current_inning.get_players()):
+                    batsmen.append(new_batsman)
+                    batsmen[current_batsman] = new_batsman
+                    print(f"New batsman: {current_inning.get_players()[new_batsman]}")
         else:
             total_runs_list.append(6)
-            print(f"{current_inning.get_players()[batsmen[current_batsman]]}Runs: 6")
+            print(f"{current_inning.get_players()[batsmen[current_batsman]]} Runs: 6")
             total_runs += 6
 
     current_inning = first_inning if total_innings == 1 else second_inning
