@@ -3,28 +3,14 @@ from logging.config import stopListening
 from turtledemo.penrose import start
 from typing import overload
 
-class players:
-    def __init__(self,name , role):
-        self.name = name
-        self.role = role
 
-        def get_name(self):
-            return self.name
-
-        def get_role(self):
-            return self.role
-
-        def set_name(self,name):
-            self.name = name
-
-        def set_role(self,role):
-            self.role = role
 
 class Inning:
     def __init__(self): #constructor: (a special class function that call itself on/upon object creation)
         self.runs_list = []
         self.team_name = ""
         self.total_wicket = 0
+        self.players = []
         print("************ Opposite Teams obj Created **************")
 
     # Getter for team_one_runs
@@ -49,8 +35,26 @@ class Inning:
     def set_total_wicket(self, total_wicket):
         self.total_wicket = total_wicket
 
+    def get_players(self):
+        return self.players
+    def set_players(self,players):
+        self.players = players
+
+
+team_squads = {
+    "pak": ["Babar Azam", "Mohammad Rizwan", "Fakhar Zaman", "Shaheen Afridi",
+            "Haris Rauf", "Shadab Khan"],
+    "afg": ["Rashid Khan", "Mohammad Nabi", "Rahmanullah Gurbaz", "Hashmatullah Shahidi",
+            "Mujeeb Ur Rahman", "Najibullah Zadran"],
+    "ind": ["Virat Kohli", "Rohit Sharma", "KL Rahul", "Jasprit Bumrah",
+            "Ravindra Jadeja", "Hardik Pandya"],
+    "aus": ["Aaron Finch", "David Warner", "Steve Smith", "Pat Cummins",
+            "Glenn Maxwell", "Mitchell Starc"]
+}
+
 print("************ Choose Games **************")
-game_Types = ["T10" , "T20" , "ODI"]
+game_Types = ["T10", "T20", "ODI"]
+
 for y , game_Type in enumerate(game_Types , 1):
     print(f"{y} , {game_Type}")
 
@@ -60,7 +64,7 @@ if 0 <= choise_game < len(game_Types):
     print(f"You choosed  {choise_Team} Game ")
 
 print("************ Choose  Teams ***************")
-teams = ["pak" , "afg" , "ind" ,"aus" , "usa"]
+teams = list (team_squads.keys())
 for index, team  in enumerate(teams , 0):
     print(f"{index+1} , {team.upper()}")
 
@@ -93,6 +97,7 @@ while True:
         print("Please enter a valid choice")
 
 
+
 print(team_A.upper() , "vs" , team_B.upper())
 
 print("************ TOSS *************")
@@ -102,15 +107,25 @@ if random_Number == 1:
 else:
     print(f" {team_B.upper()} Won the toss ")
 
+print(f"{team_A.upper()} Squad")
+for i , playes in enumerate(team_squads [team_A] ,1):
+    print(f"{i} {playes}")
+
+print(f"{team_B.upper()} Squad")
+for i , playe in enumerate(team_squads [team_B] ,1):
+    print(f"{i} {playe}")
+
 
 print("********** Match Start ***************")
 total_innings = 1
 # opposite_teams = {"team_one_runs": [], "team_two_runs": []}
 first_inning = Inning()
 first_inning.set_team_name(team_A)
+first_inning.set_players(team_squads[team_A])
 
 second_inning = Inning()
 second_inning.set_team_name(team_B)
+first_inning.set_players(team_squads[team_B])
 
 
 team_Name = first_inning if random_Number == 1 else second_inning
@@ -127,40 +142,39 @@ while total_innings <= 2: #just we need two innings
     over = choise_game
     total_runs = 0
     total_runs_list = []
+    batsmen = [0 , 1]
+    current_batsman = 0
 
+    current_inning = first_inning if total_innings == 1 else second_inning
+    print(f"\n{current_inning.get_team_name().upper()} is batting")
+    print(f"Opening batsmen: {current_inning.get_players()[batsmen[0]]} and {current_inning.get_players()[batsmen[1]]}")
     for over in range(balls):
         random_Runs = random.randint(0 , 6)
         if random_Runs == 0:
-            print("you Loss a wicket : ")
-            total_wickets += 1
-            if total_wickets >= 10:
-                print(" All out! Inning ended.")
-                break
+            print("Dot ball : ")
+
         elif random_Runs == 1:
             total_runs_list.append(1)
-            print("Runs: 1 ")
+            print(f"{current_inning.get_players()[batsmen[current_batsman]]} Runs: 1 ")
             total_runs += 1
         elif random_Runs == 2:
             total_runs_list.append(2)
-            print("Runs: 2 ")
+            print(f"{current_inning.get_players()[batsmen[current_batsman]]}Runs: 2 ")
             total_runs += 2
         elif random_Runs == 3:
             total_runs_list.append(3)
-            print("Runs: 3 ")
+            print(f"{current_inning.get_players()[batsmen[current_batsman]]}Runs: 3 ")
             total_runs += 3
         elif random_Runs == 4:
             total_runs_list.append(4)
-            print("Runs: 4 ")
+            print(f"{current_inning.get_players()[batsmen[current_batsman]]}Runs: 4 ")
             total_runs += 4
         elif random_Runs == 5:
-            print("Yor loss a wicket : ")
+            print(f"{current_inning.get_players()[batsmen[current_batsman]]} is out: ")
             total_wickets += 1
-            if total_wickets >= 10:
-                print(" All out! Inning ended.")
-                break
         else:
             total_runs_list.append(6)
-            print("Runs: 6")
+            print(f"{current_inning.get_players()[batsmen[current_batsman]]}Runs: 6")
             total_runs += 6
 
     current_inning = first_inning if total_innings == 1 else second_inning
