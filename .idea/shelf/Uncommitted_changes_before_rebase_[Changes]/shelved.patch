@@ -1,0 +1,52 @@
+Index: cricketGameInPython.py
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>import random\r\nfrom logging.config import stopListening\r\nfrom turtledemo.penrose import start\r\nfrom typing import overload\r\n\r\nclass players:\r\n    def __init__(self,name , role):\r\n        self.name = name\r\n        self.role = role\r\n\r\n        def get_name(self):\r\n            return self.name\r\n\r\n        def get_role(self):\r\n            return self.role\r\n\r\n        def set_name(self,name):\r\n            self.name = name\r\n\r\n        def set_role(self,role):\r\n            self.role = role\r\n\r\nclass Inning:\r\n    def __init__(self): #constructor: (a special class function that call itself on/upon object creation)\r\n        self.runs_list = []\r\n        self.team_name = \"\"\r\n        self.total_wicket = 0\r\n        print(\"************ Opposite Teams obj Created **************\")\r\n\r\n    # Getter for team_one_runs\r\n    def get_runs_list(self): #getter\r\n        return self.runs_list\r\n\r\n    # Getter for team_two_runs2\r\n    def set_runs_list(self, runs_list):\r\n        self.runs_list = runs_list\r\n\r\n    # Getter for team_name\r\n    def get_team_name(self): #getter\r\n        return self.team_name\r\n\r\n    # Setter for team_name\r\n    def set_team_name(self, team_name):\r\n        self.team_name = team_name\r\n\r\n    def get_total_wicket(self):  # getter\r\n        return self.total_wicket\r\n\r\n    def set_total_wicket(self, total_wicket):\r\n        self.total_wicket = total_wicket\r\n\r\nprint(\"************ Choose Games **************\")\r\ngame_Types = [\"T10\" , \"T20\" , \"ODI\"]\r\nfor y , game_Type in enumerate(game_Types , 1):\r\n    print(f\"{y} , {game_Type}\")\r\n\r\nchoise_game = int(input(\"Choose Games: \" )) -1\r\nif 0 <= choise_game < len(game_Types):\r\n    choise_Team = game_Types [choise_game]\r\n    print(f\"You choosed  {choise_Team} Game \")\r\n\r\nprint(\"************ Choose  Teams ***************\")\r\nteams = [\"pak\" , \"afg\" , \"ind\" ,\"aus\" , \"usa\"]\r\nfor index, team  in enumerate(teams , 0):\r\n    print(f\"{index+1} , {team.upper()}\")\r\n\r\nwhile True :\r\n    try:\r\n        choise_A = int(input(\"choose  Team_A: \")) - 1\r\n        if 0 <= choise_A < len(teams):\r\n            team_A = teams[choise_A]\r\n            print(f\"Your choose ,{team_A.upper()}\")\r\n            break\r\n        else:\r\n            print(f\"Please enter 1 - {len(teams)} Numbers\")\r\n    except ValueError:\r\n        print(\"Please enter a valid choice\")\r\n\r\nwhile True:\r\n    try:\r\n        choise_B = int(input(\"Choose Team_B :\")) - 1\r\n        if 0 <= choise_B < len(teams) :\r\n            team_B = teams[choise_B]\r\n            print(f\"Your choose ,{team_B.upper()}\")\r\n            if team_B != team_A:\r\n                print(\" good you select anther team \")\r\n                break\r\n            else:\r\n                print(f\"{team_A.upper()} is already selected : \")\r\n        else:\r\n            print(f\"Please enter 1 - {len(teams)}  Numbers\")\r\n    except ValueError:\r\n        print(\"Please enter a valid choice\")\r\n\r\n\r\nprint(team_A.upper() , \"vs\" , team_B.upper())\r\n\r\nprint(\"************ TOSS *************\")\r\nrandom_Number = random.randint(1 , 2)\r\nif random_Number == 1:\r\n    print(f\" {team_A.upper()} Won the toss \")\r\nelse:\r\n    print(f\" {team_B.upper()} Won the toss \")\r\n\r\n\r\nprint(\"********** Match Start ***************\")\r\ntotal_innings = 1\r\n# opposite_teams = {\"team_one_runs\": [], \"team_two_runs\": []}\r\nfirst_inning = Inning()\r\nfirst_inning.set_team_name(team_A)\r\n\r\nsecond_inning = Inning()\r\nsecond_inning.set_team_name(team_B)\r\n\r\n\r\nteam_Name = first_inning if random_Number == 1 else second_inning\r\nif choise_game  == 0:\r\n    balls = 1 * 6\r\nelif choise_game == 1:\r\n    balls = 2 * 6\r\nelse:\r\n    balls = 5 * 6\r\n\r\nwhile total_innings <= 2: #just we need two innings\r\n\r\n    total_wickets = 0\r\n    over = choise_game\r\n    total_runs = 0\r\n    total_runs_list = []\r\n\r\n    for over in range(balls):\r\n        random_Runs = random.randint(0 , 6)\r\n        if random_Runs == 0:\r\n            print(\"you Loss a wicket : \")\r\n            total_wickets += 1\r\n            if total_wickets >= 10:\r\n                print(\" All out! Inning ended.\")\r\n                break\r\n        elif random_Runs == 1:\r\n            total_runs_list.append(1)\r\n            print(\"Runs: 1 \")\r\n            total_runs += 1\r\n        elif random_Runs == 2:\r\n            total_runs_list.append(2)\r\n            print(\"Runs: 2 \")\r\n            total_runs += 2\r\n        elif random_Runs == 3:\r\n            total_runs_list.append(3)\r\n            print(\"Runs: 3 \")\r\n            total_runs += 3\r\n        elif random_Runs == 4:\r\n            total_runs_list.append(4)\r\n            print(\"Runs: 4 \")\r\n            total_runs += 4\r\n        elif random_Runs == 5:\r\n            print(\"Yor loss a wicket : \")\r\n            total_wickets += 1\r\n            if total_wickets >= 10:\r\n                print(\" All out! Inning ended.\")\r\n                break\r\n        else:\r\n            total_runs_list.append(6)\r\n            print(\"Runs: 6\")\r\n            total_runs += 6\r\n\r\n    current_inning = first_inning if total_innings == 1 else second_inning\r\n    current_inning.set_runs_list(total_runs)\r\n    current_inning.set_total_wicket(total_wickets)\r\n\r\n    print(\"*****************************************\")\r\n    print(f\"*********** {current_inning.get_team_name().upper()} Inning Details *****************\")\r\n    print( f\" {current_inning.get_team_name().upper()} Total Runs {current_inning.get_runs_list()} whit loss of  Total Wickets {current_inning.get_total_wicket()}\")\r\n\r\n    if total_innings == 1:\r\n        choice = input(\"Do you want to second inning (Y / N): \").lower()\r\n        if choice != 'y':\r\n            print(\"You do not want to continue the game. Bye.\")\r\n            break\r\n        else: #go to second innings\r\n            total_innings += 1\r\n            first_inning.set_runs_list(total_runs_list)\r\n            total_runs = []\r\n    elif total_innings == 2: #second innings completed\r\n        total_innings += 1\r\n        second_inning.set_runs_list(total_runs_list)\r\n        print(\"Doing second innings\")\r\n\r\nfirst_innings_runs = sum(first_inning.get_runs_list())\r\nfirst_innings_wickets = first_inning.get_total_wicket()\r\nsecond_innings_runs = sum (second_inning.get_runs_list())\r\nsecond_innings_wickets = second_inning.get_total_wicket()\r\ndifference = first_innings_runs - second_innings_runs\r\nprint(\"*****************************************************************\")\r\n\r\nprint(\" ****************** Match Details ***************** \")\r\nprint(f\"Team {first_inning.get_team_name().upper()} scored {first_innings_runs} runs. {first_innings_wickets} wickets.\" )\r\nprint(f\"Team {second_inning.get_team_name().upper()} scored {second_innings_runs} runs. {second_innings_wickets} wickets.\")\r\n\r\nprint(\"**************** Match Results *******************\")\r\nif first_innings_runs > second_innings_runs:\r\n    print(f\"Team {first_inning.get_team_name().upper()} won the match. whit Difference: {abs(difference)} runs\")\r\nelif first_innings_runs < second_innings_runs:\r\n    print(f\"Team {second_inning.get_team_name().upper()} won the match. whit Difference: {abs(difference)} runs\")\r\nelse:\r\n    print(\"Match Tied\")\r\n\r\nprint(\"Thanks for the game\")
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/cricketGameInPython.py b/cricketGameInPython.py
+--- a/cricketGameInPython.py	(revision bd12f743d818216064f73245965f0c32923633bb)
++++ b/cricketGameInPython.py	(date 1744742782110)
+@@ -3,28 +3,14 @@
+ from turtledemo.penrose import start
+ from typing import overload
+ 
+-class players:
+-    def __init__(self,name , role):
+-        self.name = name
+-        self.role = role
+-
+-        def get_name(self):
+-            return self.name
+ 
+-        def get_role(self):
+-            return self.role
+-
+-        def set_name(self,name):
+-            self.name = name
+-
+-        def set_role(self,role):
+-            self.role = role
+ 
+ class Inning:
+     def __init__(self): #constructor: (a special class function that call itself on/upon object creation)
+         self.runs_list = []
+         self.team_name = ""
+         self.total_wicket = 0
++        self.players = []
+         print("************ Opposite Teams obj Created **************")
+ 
+     # Getter for team_one_runs
+@@ -49,6 +35,11 @@
+     def set_total_wicket(self, total_wicket):
+         self.total_wicket = total_wicket
+ 
++    def get_players(self):
++        return self.players
++    def set_players(self,players):
++        self.players = players
++
+ print("************ Choose Games **************")
+ game_Types = ["T10" , "T20" , "ODI"]
+ for y , game_Type in enumerate(game_Types , 1):

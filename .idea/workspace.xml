@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="54ec99d7-64ba-4b4e-9182-0dd5787c05c3" name="Changes" comment="added players&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;">
+      <change beforePath="$PROJECT_DIR$/cricketGameInPython.py" beforeDir="false" afterPath="$PROJECT_DIR$/cricketGameInPython.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="SIGN_OFF_COMMIT" value="true" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ShahidAhmad110&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ShahidAhmad110/PythonProjectFirstCode.git&quot;,
+    &quot;accountId&quot;: &quot;f53d3f99-0523-4a33-b9bb-d33dcfb91393&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="2utK4cPzyIk3kkyBWoA2p9146Ae" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.cricketGameInPython.executor&quot;: &quot;Run&quot;,
+    &quot;Python.cricketGameInPython.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python.deepseekCricketGame.executor&quot;: &quot;Run&quot;,
+    &quot;Python.deepseekCricketGameCode.executor&quot;: &quot;Run&quot;,
+    &quot;Python.myCode.executor&quot;: &quot;Run&quot;,
+    &quot;Python.myPrictes.executor&quot;: &quot;Run&quot;,
+    &quot;Python.newGame.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/shahi/PycharmProjects/PythonProject&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.fonts.default&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;ChangesTree.GroupingKeys&quot;: []
+  }
+}</component>
+  <component name="RunManager" selected="Python.cricketGameInPython.py">
+    <configuration type="PythonConfigurationType" factoryName="Python">
+      <module name="PythonProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/cricketGameInPython.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="cricketGameInPython.py" type="PythonConfigurationType" factoryName="Python" temporary="true">
+      <module name="PythonProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/cricketGameInPython.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="newGame" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PythonProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/newGame.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.cricketGameInPython.py" />
+        <item itemvalue="Python.newGame" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-4f4e415b4190-aa17d162503b-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-243.26053.29" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="54ec99d7-64ba-4b4e-9182-0dd5787c05c3" name="Changes" comment="" />
+      <created>1743062241381</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1743062241381</updated>
+    </task>
+    <task id="LOCAL-00001" summary="First code in cricket game">
+      <option name="closed" value="true" />
+      <created>1743966708168</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1743966708168</updated>
+    </task>
+    <task id="LOCAL-00002" summary="First code in cricket game">
+      <option name="closed" value="true" />
+      <created>1743967172909</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1743967172909</updated>
+    </task>
+    <task id="LOCAL-00003" summary="First code in cricket game wickets condition on every inning cricketGameInPython.py">
+      <option name="closed" value="true" />
+      <created>1744178765083</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1744178765083</updated>
+    </task>
+    <task id="LOCAL-00004" summary="First code in cricket game wickets condition on every inning cricketGameInPython.py">
+      <option name="closed" value="true" />
+      <created>1744179141698</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1744179141698</updated>
+    </task>
+    <task id="LOCAL-00005" summary="First code in cricket game wickets condition on every inning &#10;Massid ball&#10;cricketGameInPython.py">
+      <option name="closed" value="true" />
+      <created>1744610014231</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1744610014231</updated>
+    </task>
+    <task id="LOCAL-00006" summary="added players names">
+      <option name="closed" value="true" />
+      <created>1744652428956</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1744652428956</updated>
+    </task>
+    <task id="LOCAL-00007" summary="added players names    crickteGameInPython.py">
+      <option name="closed" value="true" />
+      <created>1744653934300</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1744653934300</updated>
+    </task>
+    <task id="LOCAL-00008" summary="added players names    crickteGameInPython.py">
+      <option name="closed" value="true" />
+      <created>1744656177389</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1744656177389</updated>
+    </task>
+    <task id="LOCAL-00009" summary="added players names    crickteGameInPython.py">
+      <option name="closed" value="true" />
+      <created>1744658427869</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1744658427869</updated>
+    </task>
+    <task id="LOCAL-00010" summary="added players names    crickteGameInPython.py">
+      <option name="closed" value="true" />
+      <created>1744706644631</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1744706644631</updated>
+    </task>
+    <task id="LOCAL-00011" summary="added players names    crickteGameInPython.py">
+      <option name="closed" value="true" />
+      <created>1744720396223</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1744720396223</updated>
+    </task>
+    <task id="LOCAL-00012" summary="added players names    crickteGameInPython.py">
+      <option name="closed" value="true" />
+      <created>1744720565319</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1744720565319</updated>
+    </task>
+    <task id="LOCAL-00013" summary="added players names">
+      <option name="closed" value="true" />
+      <created>1744720613458</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1744720613458</updated>
+    </task>
+    <task id="LOCAL-00014" summary="added players">
+      <option name="closed" value="true" />
+      <created>1744741777397</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1744741777397</updated>
+    </task>
+    <task id="LOCAL-00015" summary="added players&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;">
+      <option name="closed" value="true" />
+      <created>1744742042011</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1744742042011</updated>
+    </task>
+    <task id="LOCAL-00016" summary="added players&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;">
+      <option name="closed" value="true" />
+      <created>1744742084261</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1744742084261</updated>
+    </task>
+    <task id="LOCAL-00017" summary="added players&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;">
+      <option name="closed" value="true" />
+      <created>1744802530365</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1744802530365</updated>
+    </task>
+    <task id="LOCAL-00018" summary="added players&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;">
+      <option name="closed" value="true" />
+      <created>1744816448913</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1744816448913</updated>
+    </task>
+    <option name="localTasksCounter" value="19" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="First code in cricketGame" />
+    <MESSAGE value="First code in cricket game" />
+    <MESSAGE value="First code in cricket game wickets condition on every inning cricketGameInPython.py" />
+    <MESSAGE value="First code in cricket game wickets condition on every inning &#10;Massid ball&#10;cricketGameInPython.py" />
+    <MESSAGE value="added players names    crickteGameInPython.py" />
+    <MESSAGE value="added players names" />
+    <MESSAGE value="added players names&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;" />
+    <MESSAGE value="added players" />
+    <MESSAGE value="added players in cricket games" />
+    <MESSAGE value="added players&#10;&lt;shahidahmad8793@gmail.com&gt;" />
+    <MESSAGE value="added players&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;" />
+    <option name="LAST_COMMIT_MESSAGE" value="added players&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;" />
+  </component>
+</project>
