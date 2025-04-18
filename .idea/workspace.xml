@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="54ec99d7-64ba-4b4e-9182-0dd5787c05c3" name="Changes" comment="first commit">
+    <list default="true" id="54ec99d7-64ba-4b4e-9182-0dd5787c05c3" name="Changes" comment="added players names">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -20,6 +20,12 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="PUSH_TAGS">
+      <GitPushTagMode>
+        <option name="argument" value="--follow-tags" />
+        <option name="title" value="Current Branch" />
+      </GitPushTagMode>
+    </option>
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
         <entry key="$PROJECT_DIR$" value="master" />
@@ -35,12 +41,12 @@
     &quot;assignee&quot;: &quot;ShahidAhmad110&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/ShahidAhmad110/PythonProjectFirstCode.git&quot;,
-    &quot;accountId&quot;: &quot;f53d3f99-0523-4a33-b9bb-d33dcfb91393&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/ShahidAhmad110/Cricket_Game.git",
+    "accountId": "f53d3f99-0523-4a33-b9bb-d33dcfb91393"
   }
-}</component>
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4
 }</component>
@@ -335,7 +341,23 @@
       <option name="project" value="LOCAL" />
       <updated>1744881923751</updated>
     </task>
-    <option name="localTasksCounter" value="23" />
+    <task id="LOCAL-00023" summary="added players names">
+      <option name="closed" value="true" />
+      <created>1744995266154</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1744995266154</updated>
+    </task>
+    <task id="LOCAL-00024" summary="added players names">
+      <option name="closed" value="true" />
+      <created>1744995414823</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1744995414823</updated>
+    </task>
+    <option name="localTasksCounter" value="25" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -359,9 +381,9 @@
     <MESSAGE value="added players" />
     <MESSAGE value="added players in cricket games" />
     <MESSAGE value="added players&#10;&lt;shahidahmad8793@gmail.com&gt;" />
-    <MESSAGE value="added players names" />
     <MESSAGE value="added players&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;" />
     <MESSAGE value="first commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="first commit" />
+    <MESSAGE value="added players names" />
+    <option name="LAST_COMMIT_MESSAGE" value="added players names" />
   </component>
 </project>
