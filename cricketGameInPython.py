@@ -128,6 +128,7 @@ second_inning.set_team_name(team_B)
 second_inning.set_players(team_squads[team_B])
 
 team_Name = first_inning if random_Number == 1 else second_inning
+
 if choise_game  == 0:
     balls = 1 * 6
 elif choise_game == 1:
@@ -143,10 +144,18 @@ while total_innings <= 2: #just we need two innings
     total_runs_list = []
     batsmen = [0 , 1]
     current_batsman = 0
+    bowler = 0
+    bowler_index = [-1]
 
+    if first_inning.get_team_name() == team_A:
+        current_bowler = second_inning
+    else:
+        current_bowler = first_inning
     current_inning = first_inning if total_innings == 1 else second_inning
     print(f"\n{current_inning.get_team_name().upper()} is batting")
     print(f"Opening batsmen: {current_inning.get_players()[batsmen[0]]} and {current_inning.get_players()[batsmen[1]]}")
+    print(f"{current_bowler.get_players()[bowler_index[bowler]]} came to the attack")
+
     for over in range(balls):
         random_Runs = random.randint(0 , 6)
         if random_Runs == 0:
@@ -169,8 +178,10 @@ while total_innings <= 2: #just we need two innings
             print(f"{current_inning.get_players()[batsmen[current_batsman]]} Runs: 4 ")
             total_runs += 4
         elif random_Runs == 5:
-            print(f"{current_inning.get_players()[batsmen[current_batsman]]} is out!")
             total_wickets += 1
+            print(f"{current_inning.get_players()[batsmen[current_batsman]]} is out!")
+            print(
+                f"{current_bowler.get_players()[bowler_index [-1]]} got a wicket!")
             if total_wickets < 10:
                 new_batsman = max(batsmen) + 1
                 if new_batsman < len(current_inning.get_players()):
