@@ -147,11 +147,14 @@ while total_innings <= 2: #just we need two innings
     bowler = 0
     bowler_index = [-1]
 
-    if first_inning.get_team_name() == team_A:
+
+
+    current_inning = first_inning if total_innings == 1 else second_inning
+    if current_inning == team_A or team_B:
         current_bowler = second_inning
     else:
         current_bowler = first_inning
-    current_inning = first_inning if total_innings == 1 else second_inning
+
     print(f"\n{current_inning.get_team_name().upper()} is batting")
     print(f"Opening batsmen: {current_inning.get_players()[batsmen[0]]} and {current_inning.get_players()[batsmen[1]]}")
     print(f"{current_bowler.get_players()[bowler_index[bowler]]} came to the attack")
