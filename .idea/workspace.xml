@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="54ec99d7-64ba-4b4e-9182-0dd5787c05c3" name="Changes" comment="added players names&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-    </list>
+    <list default="true" id="54ec99d7-64ba-4b4e-9182-0dd5787c05c3" name="Changes" comment="added players names&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -401,5 +399,16 @@
     <MESSAGE value="added players names" />
     <MESSAGE value="added players names&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;" />
     <option name="LAST_COMMIT_MESSAGE" value="added players names&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/cricketGameInPython.py</url>
+          <line>169</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
