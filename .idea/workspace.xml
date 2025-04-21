@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="54ec99d7-64ba-4b4e-9182-0dd5787c05c3" name="Changes" comment="added players names">
+    <list default="true" id="54ec99d7-64ba-4b4e-9182-0dd5787c05c3" name="Changes" comment="added players names&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -41,12 +41,12 @@
     &quot;assignee&quot;: &quot;ShahidAhmad110&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/ShahidAhmad110/Cricket_Game.git",
-    "accountId": "f53d3f99-0523-4a33-b9bb-d33dcfb91393"
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ShahidAhmad110/Cricket_Game.git&quot;,
+    &quot;accountId&quot;: &quot;f53d3f99-0523-4a33-b9bb-d33dcfb91393&quot;
   }
-}]]></component>
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4
 }</component>
@@ -357,7 +357,23 @@
       <option name="project" value="LOCAL" />
       <updated>1744995414823</updated>
     </task>
-    <option name="localTasksCounter" value="25" />
+    <task id="LOCAL-00025" summary="added players names&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;">
+      <option name="closed" value="true" />
+      <created>1745001264028</created>
+      <option name="number" value="00025" />
+      <option name="presentableId" value="LOCAL-00025" />
+      <option name="project" value="LOCAL" />
+      <updated>1745001264028</updated>
+    </task>
+    <task id="LOCAL-00026" summary="added players names&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;">
+      <option name="closed" value="true" />
+      <created>1745252382410</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
+      <option name="project" value="LOCAL" />
+      <updated>1745252382410</updated>
+    </task>
+    <option name="localTasksCounter" value="27" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -377,13 +393,13 @@
     <MESSAGE value="First code in cricket game wickets condition on every inning cricketGameInPython.py" />
     <MESSAGE value="First code in cricket game wickets condition on every inning &#10;Massid ball&#10;cricketGameInPython.py" />
     <MESSAGE value="added players names    crickteGameInPython.py" />
-    <MESSAGE value="added players names&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;" />
     <MESSAGE value="added players" />
     <MESSAGE value="added players in cricket games" />
     <MESSAGE value="added players&#10;&lt;shahidahmad8793@gmail.com&gt;" />
     <MESSAGE value="added players&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;" />
     <MESSAGE value="first commit" />
     <MESSAGE value="added players names" />
-    <option name="LAST_COMMIT_MESSAGE" value="added players names" />
+    <MESSAGE value="added players names&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;" />
+    <option name="LAST_COMMIT_MESSAGE" value="added players names&#10;&#10;Signed-off-by: ShahidAhmad &lt;shahidahmad8793@gmail.com&gt;" />
   </component>
 </project>
