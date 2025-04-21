@@ -145,15 +145,17 @@ while total_innings <= 2: #just we need two innings
     batsmen = [0 , 1]
     current_batsman = 0
     bowler = 0
+    bowler_wicket = []
     bowler_index = [-1]
 
 
 
     current_inning = first_inning if total_innings == 1 else second_inning
-    if current_inning == team_A or team_B:
-        current_bowler = second_inning
-    else:
+
+    if current_inning == team_B:
         current_bowler = first_inning
+    else:
+        current_bowler = second_inning
 
     print(f"\n{current_inning.get_team_name().upper()} is batting")
     print(f"Opening batsmen: {current_inning.get_players()[batsmen[0]]} and {current_inning.get_players()[batsmen[1]]}")
@@ -182,6 +184,8 @@ while total_innings <= 2: #just we need two innings
             total_runs += 4
         elif random_Runs == 5:
             total_wickets += 1
+            bowler_wicket.append(total_wickets)
+            bowler += 1
             print(f"{current_inning.get_players()[batsmen[current_batsman]]} is out!")
             print(
                 f"{current_bowler.get_players()[bowler_index [-1]]} got a wicket!")
@@ -203,6 +207,7 @@ while total_innings <= 2: #just we need two innings
     print("*****************************************")
     print(f"*********** {current_inning.get_team_name().upper()} Inning Details *****************")
     print( f" {current_inning.get_team_name().upper()} Total Runs {current_inning.get_runs_list()} whit loss of  Total Wickets {current_inning.get_total_wicket()}")
+    print(f"{current_bowler.get_players()[bowler_index[-1]]} got Wicket {bowler}")
 
     if total_innings == 1:
         choice = input("Do you want to second inning (Y / N): ").lower()
@@ -222,6 +227,7 @@ first_innings_runs = sum(first_inning.get_runs_list())
 first_innings_wickets = first_inning.get_total_wicket()
 second_innings_runs = sum (second_inning.get_runs_list())
 second_innings_wickets = second_inning.get_total_wicket()
+
 difference = first_innings_runs - second_innings_runs
 print("*****************************************************************")
 
