@@ -151,11 +151,8 @@ while total_innings <= 2: #just we need two innings
 
 
     current_inning = first_inning if total_innings == 1 else second_inning
+    current_bowler = random_Number if first_inning == 1 else second_inning
 
-    if current_inning == team_B:
-        current_bowler = first_inning
-    else:
-        current_bowler = second_inning
 
     print(f"\n{current_inning.get_team_name().upper()} is batting")
     print(f"Opening batsmen: {current_inning.get_players()[batsmen[0]]} and {current_inning.get_players()[batsmen[1]]}")
