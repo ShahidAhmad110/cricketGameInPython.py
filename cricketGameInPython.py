@@ -11,6 +11,7 @@ class Inning:
         self.team_name = ""
         self.total_wicket = 0
         self.players = []
+        self.tournaments = []
         print("************ Opposite Teams obj Created **************")
 
     # Getter for team_one_runs
@@ -40,6 +41,11 @@ class Inning:
     def set_players(self,players):
         self.players = players
 
+    def set_tournament(self ,tournament):
+        self.tournaments = tournament
+
+    def get_tounament(self):
+        return self.tournaments
 
 team_squads = {
     "pak": ["Babar Azam", "Mohammad Rizwan", "Fakhar Zaman", "Shaheen Afridi",
@@ -51,6 +57,10 @@ team_squads = {
     "aus": ["Aaron Finch", "David Warner", "Steve Smith", "Pat Cummins",
             "Glenn Maxwell", "Mitchell Starc"]
 }
+
+
+
+
 
 print("************ Choose Games **************")
 game_Types = ["T10", "T20", "ODI"]
@@ -95,6 +105,7 @@ while True:
             print(f"Please enter 1 - {len(teams)}  Numbers")
     except ValueError:
         print("Please enter a valid choice")
+
 
 
 
@@ -165,19 +176,19 @@ while total_innings <= 2: #just we need two innings
 
         elif random_Runs == 1:
             total_runs_list.append(1)
-            print(f"{current_inning.get_players()[batsmen[current_batsman]]} Runs: 1 ")
+            print(f"{current_bowler.get_players()[bowler_index[-1]]} to {current_inning.get_players()[batsmen[current_batsman]]} Runs: 1 ")
             total_runs += 1
         elif random_Runs == 2:
             total_runs_list.append(2)
-            print(f"{current_inning.get_players()[batsmen[current_batsman]]} Runs: 2 ")
+            print(f"{current_bowler.get_players()[bowler_index[-1]]} to {current_inning.get_players()[batsmen[current_batsman]]} Runs: 2 ")
             total_runs += 2
         elif random_Runs == 3:
             total_runs_list.append(3)
-            print(f"{current_inning.get_players()[batsmen[current_batsman]]} Runs: 3 ")
+            print(f"{current_bowler.get_players()[bowler_index[-1]]} to {current_inning.get_players()[batsmen[current_batsman]]} Runs: 3 ")
             total_runs += 3
         elif random_Runs == 4:
             total_runs_list.append(4)
-            print(f"{current_inning.get_players()[batsmen[current_batsman]]} Runs: 4 ")
+            print(f"{current_bowler.get_players()[bowler_index[-1]]} to {current_inning.get_players()[batsmen[current_batsman]]} Runs: 4 ")
             total_runs += 4
         elif random_Runs == 5:
             total_wickets += 1
@@ -194,7 +205,7 @@ while total_innings <= 2: #just we need two innings
                     print(f"New batsman: {current_inning.get_players()[new_batsman]}")
         else:
             total_runs_list.append(6)
-            print(f"{current_inning.get_players()[batsmen[current_batsman]]} Runs: 6")
+            print(f"{current_bowler.get_players()[bowler_index[-1]]} to {current_inning.get_players()[batsmen[current_batsman]]} Runs: 6")
             total_runs += 6
 
     current_inning = first_inning if total_innings == 1 else second_inning
